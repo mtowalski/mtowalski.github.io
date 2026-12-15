@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <title>Firefox Gecko</title>
+  <defs>
+    <pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0 48 28M48 0 0 28" stroke="#ff7754" stroke-opacity=".16" stroke-width=".7"/>
+    </pattern>
+    <linearGradient id="top" x2=".8" y2="1">
+      <stop stop-color="#5b2022"/><stop offset="1" stop-color="#29121b"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#712231"/><stop offset=".5" stop-color="#d54840"/><stop offset=".51" stop-color="#8a2338"/><stop offset="1" stop-color="#41111f"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ff303d" stop-opacity=".45"/><stop offset="1" stop-color="#ff303d" stop-opacity="0"/></radialGradient>
+    <g id="traces" stroke="#ff5f54" stroke-width="1.1">
+      <path d="m110 120-49 29H29l-40 23m131-46-101 59m110-54-42 25v10l-49 29m101-57-40 24v23l-63 37m116-78-40 23v30l-79 46m128-95-33 20v33l-78 46m123-93-31 18v34l-74 43m117-89-22 13v41l-52 30"/>
+      <circle cx="38" cy="195" r="3"/><circle cx="19" cy="185" r="3"/>
+      <circle cx="99" cy="185" r="2" fill="#ff8a4c"/>
+    </g>
+    <path id="pin" d="m111 118-9 5v8l-9 5 5 3 10-6v-8l9-5" fill="#692527" stroke="#ff8664" stroke-linejoin="round"/>
+    <g id="pins">
+      <use href="#pin"/><use href="#pin" x="11" y="6.4"/><use href="#pin" x="22" y="12.8"/><use href="#pin" x="33" y="19.2"/>
+      <use href="#pin" x="44" y="25.6"/><use href="#pin" x="55" y="32"/><use href="#pin" x="66" y="38.4"/><use href="#pin" x="77" y="44.8"/>
+    </g>
+  </defs>
+  <path fill="url(#grid)" d="M0 0h400v240H0z"/>
+  <g opacity=".65">
+    <use href="#traces"/><use href="#traces" transform="translate(400 0) scale(-1 1)"/>
+    <use href="#traces" transform="translate(0 240) scale(1 -1)"/><use href="#traces" transform="translate(400 240) scale(-1 -1)"/>
+  </g>
+  <ellipse cx="200" cy="126" rx="157" ry="113" fill="url(#glow)"/>
+  <g stroke="#ff694f" stroke-linejoin="round" stroke-width="1.5">
+    <path d="m99 108 101 58 101-58v17l-101 59-101-59Z" fill="url(#edge)"/>
+    <path d="m99 108 101-59 101 59-101 59Z" fill="#311418"/>
+    <path d="m111 108 89-52 89 52-89 52Z" stroke-width=".8"/>
+    <path d="m124 96 76 43 76-43v13l-76 44-76-44Z" fill="url(#edge)"/>
+    <path d="m124 96 76-44 76 44-76 44Z" fill="url(#top)" stroke="#ffab72"/>
+    <path d="m134 96 66-38 66 38-66 38Z" stroke-width=".8"/>
+  </g>
+  <use href="#pins"/><use href="#pins" transform="translate(400 0) scale(-1 1)"/>
+<g transform="matrix(.86 .5 -.86 .5 200 96)" fill="#ffb47c" color="#ffb47c">
+    <g transform="translate(0 -14)" fill="currentColor">
+      <path d="M-8 9Q-14 3-7-2Q0-8 7-2Q14 3 8 9L5 17H-5Z"/>
+      <g stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+        <path d="M-7 5L-20 1M-5 1L-14-10M0 1V-16M5 1L14-10M7 5L20 1"/>
+      </g>
+      <circle cx="-20" cy="1" r="4.3"/><circle cx="-14" cy="-10" r="4.3"/><circle cy="-16" r="4.3"/><circle cx="14" cy="-10" r="4.3"/><circle cx="20" cy="1" r="4.3"/>
+    </g>
+    <g aria-label="GECKO" fill-rule="evenodd" transform="translate(-36.5 10) scale(0.9359 1.1667)">
+      <path transform="translate(0)" d="M14 6H10V4H4V14H10V11H7V8H14V14Q14 18 10 18H4Q0 18 0 14V4Q0 0 4 0H10Q14 0 14 4Z"/>
+      <path transform="translate(16)" d="M0 0H13V4H4V7H12V11H4V14H13V18H0Z"/>
+      <path transform="translate(31)" d="M14 7H10V4H4V14H10V11H14V14Q14 18 10 18H4Q0 18 0 14V4Q0 0 4 0H10Q14 0 14 4Z"/>
+      <path transform="translate(47)" d="M0 0H4V7L10 0H15L8 9L15 18H10L4 11V18H0Z"/>
+      <path transform="translate(64)" d="M4 0H10Q14 0 14 4V14Q14 18 10 18H4Q0 18 0 14V4Q0 0 4 0ZM4 4V14H10V4Z"/>
+    </g>
+  </g>
+</svg>

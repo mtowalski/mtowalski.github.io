@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <title>Safari</title>
+  <defs>
+    <pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0 48 28M48 0 0 28" stroke="#56baff" stroke-opacity=".16" stroke-width=".7"/>
+    </pattern>
+    <linearGradient id="top" x2=".8" y2="1">
+      <stop stop-color="#113f68"/><stop offset="1" stop-color="#0b1c34"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#144273"/><stop offset=".5" stop-color="#2667a8"/><stop offset=".51" stop-color="#163f78"/><stop offset="1" stop-color="#101d40"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#007dff" stop-opacity=".45"/><stop offset="1" stop-color="#007dff" stop-opacity="0"/></radialGradient>
+    <g id="traces" stroke="#3fa8ff" stroke-width="1.1">
+      <path d="m110 120-49 29H29l-40 23m131-46-101 59m110-54-42 25v10l-49 29m101-57-40 24v23l-63 37m116-78-40 23v30l-79 46m128-95-33 20v33l-78 46m123-93-31 18v34l-74 43m117-89-22 13v41l-52 30"/>
+      <circle cx="38" cy="195" r="3"/><circle cx="19" cy="185" r="3"/>
+      <circle cx="99" cy="185" r="2" fill="#46ceff"/>
+    </g>
+    <path id="pin" d="m111 118-9 5v8l-9 5 5 3 10-6v-8l9-5" fill="#184b73" stroke="#72ccff" stroke-linejoin="round"/>
+    <g id="pins">
+      <use href="#pin"/><use href="#pin" x="11" y="6.4"/><use href="#pin" x="22" y="12.8"/><use href="#pin" x="33" y="19.2"/>
+      <use href="#pin" x="44" y="25.6"/><use href="#pin" x="55" y="32"/><use href="#pin" x="66" y="38.4"/><use href="#pin" x="77" y="44.8"/>
+    </g>
+  </defs>
+  <path fill="url(#grid)" d="M0 0h400v240H0z"/>
+  <g opacity=".65">
+    <use href="#traces"/><use href="#traces" transform="translate(400 0) scale(-1 1)"/>
+    <use href="#traces" transform="translate(0 240) scale(1 -1)"/><use href="#traces" transform="translate(400 240) scale(-1 -1)"/>
+  </g>
+  <ellipse cx="200" cy="126" rx="157" ry="113" fill="url(#glow)"/>
+  <g stroke="#49baff" stroke-linejoin="round" stroke-width="1.5">
+    <path d="m99 108 101 58 101-58v17l-101 59-101-59Z" fill="url(#edge)"/>
+    <path d="m99 108 101-59 101 59-101 59Z" fill="#0c2036"/>
+    <path d="m111 108 89-52 89 52-89 52Z" stroke-width=".8"/>
+    <path d="m124 96 76 43 76-43v13l-76 44-76-44Z" fill="url(#edge)"/>
+    <path d="m124 96 76-44 76 44-76 44Z" fill="url(#top)" stroke="#a5eaff"/>
+    <path d="m134 96 66-38 66 38-66 38Z" stroke-width=".8"/>
+  </g>
+  <use href="#pins"/><use href="#pins" transform="translate(400 0) scale(-1 1)"/>
+<g transform="matrix(.86 .5 -.86 .5 200 96)" fill="#a3e6ff" color="#a3e6ff">
+    <circle r="34" fill="#126aba" stroke-width="3" stroke="#bfeeff"/>
+    <g stroke="#d9f7ff" stroke-width="1.7"><path d="M0-30v7" transform="rotate(0)"/><path d="M0-30v3.5" transform="rotate(11.25)"/><path d="M0-30v3.5" transform="rotate(22.5)"/><path d="M0-30v3.5" transform="rotate(33.75)"/><path d="M0-30v7" transform="rotate(45)"/><path d="M0-30v3.5" transform="rotate(56.25)"/><path d="M0-30v3.5" transform="rotate(67.5)"/><path d="M0-30v3.5" transform="rotate(78.75)"/><path d="M0-30v7" transform="rotate(90)"/><path d="M0-30v3.5" transform="rotate(101.25)"/><path d="M0-30v3.5" transform="rotate(112.5)"/><path d="M0-30v3.5" transform="rotate(123.75)"/><path d="M0-30v7" transform="rotate(135)"/><path d="M0-30v3.5" transform="rotate(146.25)"/><path d="M0-30v3.5" transform="rotate(157.5)"/><path d="M0-30v3.5" transform="rotate(168.75)"/><path d="M0-30v7" transform="rotate(180)"/><path d="M0-30v3.5" transform="rotate(191.25)"/><path d="M0-30v3.5" transform="rotate(202.5)"/><path d="M0-30v3.5" transform="rotate(213.75)"/><path d="M0-30v7" transform="rotate(225)"/><path d="M0-30v3.5" transform="rotate(236.25)"/><path d="M0-30v3.5" transform="rotate(247.5)"/><path d="M0-30v3.5" transform="rotate(258.75)"/><path d="M0-30v7" transform="rotate(270)"/><path d="M0-30v3.5" transform="rotate(281.25)"/><path d="M0-30v3.5" transform="rotate(292.5)"/><path d="M0-30v3.5" transform="rotate(303.75)"/><path d="M0-30v7" transform="rotate(315)"/><path d="M0-30v3.5" transform="rotate(326.25)"/><path d="M0-30v3.5" transform="rotate(337.5)"/><path d="M0-30v3.5" transform="rotate(348.75)"/></g>
+    <g transform="rotate(4)">
+      <path fill="#fff" d="M-6 0L0 30L6 0Z"/><path fill="#a2cde9" d="M0 0V30L6 0Z"/>
+      <path fill="#ff6551" d="M-6 0L0-30L6 0Z"/><path fill="#ed3735" d="M0 0V-30L6 0Z"/>
+      <circle r="2.8" fill="#fff"/>
+    </g>
+  </g>
+</svg>
