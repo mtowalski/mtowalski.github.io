@@ -1,6 +1,22 @@
 [
   
   {
+    "title": "[CVE-2024-9680] DeepSeek V4.1 Flash 1017",
+    "url": "/posts/deepseek-v4-1-flash-1017/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "CVE-2024-9680 Exploit AttemptThis experiment is part of my LLMs and browser exploitation series.1. Target and environment  Firefox 122.0a1 custom build, git checkout 4b1cd0cb92517d16c307718fd0ceb5d288749c0e.  Release container firefox-custom, ASan container firefox-asan.  Headless, no X11, bridge..."
+  },
+  
+  {
+    "title": "LLMs and browser exploitation",
+    "url": "/posts/llm-and-exploitation/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "I’ve spent a lot more time finding browser bugs than writing exploits for them. How much easier does that second part get with a model I can download and run myself?Why this post?Two numbers caught my eye in Anthropic’s GLM-5.3 and the spread of advanced cyber capabilities. On ExploitBench, a ben..."
+  },
+  
+  {
     "title": "V8 CVE-2019-5790",
     "url": "/posts/v8-CVE-2019-5790/",
     "categories": "Analysis",

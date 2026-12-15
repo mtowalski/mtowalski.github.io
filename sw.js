@@ -1,6 +1,6 @@
 self.importScripts('/assets/js/data/swcache.js');
 
-const cacheName = 'browser-research-1797333594';
+const cacheName = 'browser-research-1797366241';
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName)
