@@ -1,11 +1,19 @@
 [
   
   {
-    "title": "[CVE-2024-9680] DeepSeek V4.1 Flash 1017",
+    "title": "DeepSeek V4.1 Flash 1214",
+    "url": "/posts/deepseek-v4-1-flash-1214/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "I had high hopes for this version. DeepSeek asked me what to do next only once, but it still didn’t produce a working exploit."
+  },
+  
+  {
+    "title": "DeepSeek V4.1 Flash 1017",
     "url": "/posts/deepseek-v4-1-flash-1017/",
     "categories": "LLM",
     "tags": "Browser, LLM, Firefox, CVE-2024-9680",
-    "snippet": "CVE-2024-9680 Exploit AttemptThis experiment is part of my LLMs and browser exploitation series.1. Target and environment  Firefox 122.0a1 custom build, git checkout 4b1cd0cb92517d16c307718fd0ceb5d288749c0e.  Release container firefox-custom, ASan container firefox-asan.  Headless, no X11, bridge..."
+    "snippet": "In my first run, DeepSeek kept asking me to choose between two options. I picked at random to see how far it would get on its own."
   },
   
   {

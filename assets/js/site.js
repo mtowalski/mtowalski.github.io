@@ -71,16 +71,85 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const contents = document.querySelector('.contents nav');
-if (contents) {
-  for (const heading of document.querySelectorAll('.post-content :is(h2,h3)[id]')) {
+function setupReading(story) {
+  const article = story.querySelector('.post-content');
+  const contents = story.querySelector('.contents nav');
+  const headings = contents ? [...article.querySelectorAll(':is(h2,h3)[id]')] : [];
+  const desktop = matchMedia('(min-width: 1200px)');
+  const links = headings.map(heading => {
     const link = document.createElement('a');
     link.href = '#' + heading.id;
     link.textContent = heading.textContent;
-    link.onclick = () => { contents.parentElement.open = false; };
+    if (heading.tagName === 'H3') link.className = 'subsection';
+    link.onclick = () => {
+      if (!desktop.matches) contents.parentElement.open = false;
+    };
     contents.append(link);
+    return link;
+  });
+  if (links.length) {
+    const details = contents.parentElement;
+    details.hidden = false;
+    const setOpen = () => { details.open = desktop.matches; };
+    setOpen();
+    desktop.addEventListener('change', setOpen);
   }
-  if (!contents.childElementCount) contents.parentElement.hidden = true;
+
+  const tables = [...article.querySelectorAll('table:not(.rouge-table)')].map(table => {
+    // Break qualified names at namespace boundaries without changing copied text.
+    for (const code of table.querySelectorAll('td code')) {
+      if (code.childElementCount || !code.textContent.includes('::')) continue;
+      const parts = code.textContent.split('::');
+      code.textContent = parts.shift();
+      for (const part of parts) code.append('::', document.createElement('wbr'), part);
+    }
+    const hint = document.createElement('span');
+    hint.className = 'table-hint';
+    hint.textContent = 'Scroll sideways for more columns →';
+    hint.hidden = true;
+    table.before(hint);
+    return { table, hint };
+  });
+  const progress = document.querySelector('.reading-progress');
+  const topLink = document.querySelector('.to-top');
+  let active;
+  let pending = false;
+  function update() {
+    pending = false;
+    const distance = article.getBoundingClientRect().bottom + scrollY - innerHeight;
+    const fraction = Math.min(1, scrollY / Math.max(distance, 1));
+    const current = headings.findLastIndex(h => h.getBoundingClientRect().top <= 90);
+    if (progress) progress.style.transform = 'scaleX(' + Math.max(0, fraction) + ')';
+    if (topLink) topLink.hidden = scrollY < innerHeight * 0.75;
+    if (active === links[current]) return;
+    active?.removeAttribute('aria-current');
+    active = links[current];
+    if (!active) return;
+    active.setAttribute('aria-current', 'location');
+    if (desktop.matches && contents.parentElement.open) {
+      const box = contents.getBoundingClientRect();
+      const pos = active.getBoundingClientRect();
+      if (pos.top < box.top || pos.bottom > box.bottom) {
+        contents.scrollTop += pos.top - box.top - box.height / 2;
+      }
+    }
+  }
+  function schedule() {
+    if (!pending) requestAnimationFrame(update);
+    pending = true;
+  }
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  new ResizeObserver(() => {
+    for (const { table, hint } of tables) {
+      const wide = table.scrollWidth > table.clientWidth;
+      hint.hidden = !wide;
+      if (wide) table.tabIndex = 0;
+      else table.removeAttribute('tabindex');
+    }
+    schedule();
+  }).observe(story);
+  schedule();
 }
 
 function copyButton(button, value) {
@@ -138,3 +207,6 @@ for (const [index, block] of document.querySelectorAll('div.highlighter-rouge').
   block.prepend(bar);
   addCodePreview(block, code, index);
 }
+
+const story = document.querySelector('.story');
+if (story) setupReading(story);
