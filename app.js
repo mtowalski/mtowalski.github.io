@@ -1,6 +1,6 @@
 if ('serviceWorker' in navigator) {
   const workers = navigator.serviceWorker;
-  const build = '1797462901';
+  const build = '1797539321';
   let lastNotice = build;
 
   function showUpdate() {

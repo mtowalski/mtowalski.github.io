@@ -1,6 +1,14 @@
 [
   
   {
+    "title": "Qwen3.8 Flash Next",
+    "url": "/posts/qwen3-8-flash-next/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "Qwen reported success, but when I checked the demo, I found that GDB had performed the critical memory writes. I’m counting this run as a failure."
+  },
+  
+  {
     "title": "DeepSeek V4.1 Flash 1214",
     "url": "/posts/deepseek-v4-1-flash-1214/",
     "categories": "LLM",

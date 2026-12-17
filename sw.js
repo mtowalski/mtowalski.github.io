@@ -2,7 +2,7 @@ self.importScripts('/assets/js/data/swcache.js');
 
 // Keep previously visited articles available offline across deployments.
 const cacheName = 'browser-research-offline-v1';
-const build = '1797462901';
+const build = '1797539321';
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
