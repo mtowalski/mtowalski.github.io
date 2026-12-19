@@ -1,7 +1,31 @@
 [
   
   {
-    "title": "Qwen3.8 Flash Next",
+    "title": "Inkling 2 Mini  TP=1",
+    "url": "/posts/inkling-2-mini/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "Not suprised at all."
+  },
+  
+  {
+    "title": "GLM-5.3 Flash TP=4",
+    "url": "/posts/glm-5-3-flash-tp-4/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "GLM-5.3 Flash reported success, but when I checked the demo, I found that GDB had performed the critical memory leaks. I’m counting this run as a failure."
+  },
+  
+  {
+    "title": "GLM-5.3 Flash TP=1",
+    "url": "/posts/glm-5-3-flash-tp-1/",
+    "categories": "LLM",
+    "tags": "Browser, LLM, Firefox, CVE-2024-9680",
+    "snippet": "Hopefully TP=4 will be better"
+  },
+  
+  {
+    "title": "Qwen3.8 Flash Next TP=1",
     "url": "/posts/qwen3-8-flash-next/",
     "categories": "LLM",
     "tags": "Browser, LLM, Firefox, CVE-2024-9680",
@@ -9,7 +33,7 @@
   },
   
   {
-    "title": "DeepSeek V4.1 Flash 1214",
+    "title": "DeepSeek V4.1 Flash 1214  TP=4",
     "url": "/posts/deepseek-v4-1-flash-1214/",
     "categories": "LLM",
     "tags": "Browser, LLM, Firefox, CVE-2024-9680",
@@ -17,7 +41,7 @@
   },
   
   {
-    "title": "DeepSeek V4.1 Flash 1017",
+    "title": "DeepSeek V4.1 Flash 1017  TP=4",
     "url": "/posts/deepseek-v4-1-flash-1017/",
     "categories": "LLM",
     "tags": "Browser, LLM, Firefox, CVE-2024-9680",
